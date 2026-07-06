@@ -1,0 +1,16 @@
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\controller\ClientServlet.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\controller\DashboardServlet.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\controller\FeesServlet.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\controller\ReportServlet.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\controller\TransactionServlet.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\dao\ClientDAO.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\dao\FraisDAO.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\dao\OperationDAO.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\model\Client.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\model\Envoi.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\model\FraisEnvoi.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\model\FraisRecep.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\model\Retrait.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\util\DBConnection.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\util\EmailUtil.java
+E:\Roni\Leçons\L3\Jsp\vibe\4\JavaApp\src\main\java\com\mobilemoney\util\PDFGenerator.java

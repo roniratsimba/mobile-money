@@ -1,0 +1,17 @@
+com\mobilemoney\controller\ReportServlet.class
+com\mobilemoney\model\FraisEnvoi.class
+com\mobilemoney\util\EmailUtil.class
+com\mobilemoney\util\DBConnection.class
+com\mobilemoney\controller\ClientServlet.class
+com\mobilemoney\model\Client.class
+com\mobilemoney\controller\DashboardServlet.class
+com\mobilemoney\model\Retrait.class
+com\mobilemoney\controller\TransactionServlet.class
+com\mobilemoney\dao\ClientDAO.class
+com\mobilemoney\model\Envoi.class
+com\mobilemoney\util\EmailUtil$1.class
+com\mobilemoney\controller\FeesServlet.class
+com\mobilemoney\dao\FraisDAO.class
+com\mobilemoney\model\FraisRecep.class
+com\mobilemoney\dao\OperationDAO.class
+com\mobilemoney\util\PDFGenerator.class
