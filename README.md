@@ -17,29 +17,12 @@ Ce projet est une application web réalisée en JSP/Java pour la gestion des tra
 3. **Apache Tomcat 9** ou supérieur.
 4. **IntelliJ IDEA Community** (ou tout autre IDE).
 
-## Configuration de la Base de Données
-1. Lancez `pgAdmin` ou `psql`.
-2. Exécutez le script contenu dans `JavaApp/sql/schema.sql`.
-   - Utilisateur : `postgres`
-   - Mot de passe : `roni123`
-   - Base de données : `mobile_money`
-
-## Configuration du Projet
-### Envoi d'Email
-La configuration de l'email se trouve dans `src/main/java/com/mobilemoney/util/EmailUtil.java` :
-- Email : `roniraz.mr@gmail.com`
-- Mot de passe : `ddfhigerwsppmfot` (Mot de passe d'application)
-
-### Exportation PDF
-Le projet utilise la bibliothèque `iText` ou `OpenPDF`. Les JARs nécessaires doivent être inclus dans le dossier `WEB-INF/lib` ou gérés via Maven (`pom.xml`).
-
-## Déplacement/Déploiement vers Tomcat (Manuel)
-Comme IntelliJ Community ne gère pas directement Tomcat :
-1. Compilez le projet en utilisant Maven : `mvn clean package`.
-2. Récupérez le fichier `.war` généré dans le dossier `target/`.
-3. Copiez ce fichier dans le dossier `webapps` de votre installation Tomcat.
+## Déplacement/Déploiement vers Tomcat
+1. Compiler le projet en utilisant Maven : `mvn clean package`.
+2. Récupérer le fichier `.war` généré dans le dossier `target/`.
+3. Copier ce fichier dans le dossier `webapps` de l'installation Tomcat.
 4. Démarrez Tomcat (`bin/startup.bat` ou `bin/startup.sh`).
-5. Accédez à l'application via `http://localhost:8080/votre-nom-de-war`.
+5. Accédez à l'application via `http://localhost:8080/le_nom_de_war`.
 
 ## Structure du Code
 - `com.mobilemoney.model` : Classes Java représentant les tables.
